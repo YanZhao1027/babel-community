@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "frameworkId": "operating-systems",
+  "title": "操作系统 · 知识星图",
+  "description": "从计算机的基本执行模型出发，逐层理解进程、调度、并发、内存和文件系统。箭头表示先修关系。",
+  "nodes": [
+    {
+      "id": "deadlock",
+      "title": "死锁分析",
+      "prerequisites": [
+        "scheduling",
+        "sync"
+      ],
+      "sources": []
+    },
+    {
+      "id": "design",
+      "title": "操作系统综合设计",
+      "prerequisites": [
+        "deadlock",
+        "filesystem",
+        "vm"
+      ],
+      "sources": []
+    },
+    {
+      "id": "filesystem",
+      "title": "文件系统与缓存",
+      "prerequisites": [
+        "kernel",
+        "memory"
+      ],
+      "sources": []
+    },
+    {
+      "id": "hardware",
+      "title": "计算机执行模型",
+      "prerequisites": [],
+      "sources": []
+    },
+    {
+      "id": "kernel",
+      "title": "内核与系统调用",
+      "prerequisites": [
+        "hardware"
+      ],
+      "sources": []
+    },
+    {
+      "id": "memory",
+      "title": "地址空间与分页",
+      "prerequisites": [
+        "kernel"
+      ],
+      "sources": []
+    },
+    {
+      "id": "process",
+      "title": "进程与线程",
+      "prerequisites": [
+        "kernel"
+      ],
+      "sources": []
+    },
+    {
+      "id": "scheduling",
+      "title": "CPU 调度",
+      "prerequisites": [
+        "process"
+      ],
+      "sources": []
+    },
+    {
+      "id": "sync",
+      "title": "互斥与同步",
+      "prerequisites": [
+        "process"
+      ],
+      "sources": []
+    },
+    {
+      "id": "vm",
+      "title": "虚拟内存与置换",
+      "prerequisites": [
+        "memory"
+      ],
+      "sources": []
+    }
+  ]
+}

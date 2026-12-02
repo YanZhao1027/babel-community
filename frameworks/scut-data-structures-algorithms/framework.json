@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "frameworkId": "scut-data-structures-algorithms",
+  "title": "SCUT · 数据结构与算法",
+  "description": "以华南理工大学软件学院公开课程资料为线索，独立重写数据结构、图算法与算法设计范式。Git 先修 DAG 把逻辑结构、存储表示、复杂度分析、典型算法与设计策略连接起来；不包含原始课件、试卷或他人笔记。",
+  "nodes": [
+    {
+      "id": "algorithm-foundations",
+      "title": "算法、抽象数据类型与问题建模",
+      "prerequisites": [],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/1%20引言.md",
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析",
+        "https://github.com/4512abc/SCUT/blob/main/大二下课程资料/算法设计与分析/1-Introduction-20240326(v1).ppt"
+      ]
+    },
+    {
+      "id": "complexity-analysis",
+      "title": "算法效率分析与渐近复杂度",
+      "prerequisites": ["algorithm-foundations"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/2%20复杂度分析.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec2-Algorithm%20Analysis.md",
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析",
+        "https://github.com/4512abc/SCUT/blob/main/大二下课程资料/算法设计与分析/2-Fundamentals%20of%20the%20Analysis%20of%20Algorithm%20Efficiency-20240326(v1).ppt"
+      ]
+    },
+    {
+      "id": "adt-and-storage",
+      "title": "数据结构的存储表示与操作成本",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/1%20引言.md"
+      ]
+    },
+    {
+      "id": "linear-lists",
+      "title": "线性表、数组与链表",
+      "prerequisites": ["adt-and-storage"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/3%20线性表.md"
+      ]
+    },
+    {
+      "id": "stacks-queues",
+      "title": "栈、队列与典型应用",
+      "prerequisites": ["linear-lists"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/3.1%20栈、队列、数组.md"
+      ]
+    },
+    {
+      "id": "strings-kmp",
+      "title": "字符串表示与模式匹配",
+      "prerequisites": ["linear-lists", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/3.2%20串.md"
+      ]
+    },
+    {
+      "id": "trees-traversal",
+      "title": "树、二叉树与遍历",
+      "prerequisites": ["adt-and-storage", "stacks-queues"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/4%20树.md"
+      ]
+    },
+    {
+      "id": "search-trees",
+      "title": "搜索树与平衡查找",
+      "prerequisites": ["trees-traversal", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/4%20树.md"
+      ]
+    },
+    {
+      "id": "heaps-priority-queues",
+      "title": "堆与优先队列",
+      "prerequisites": ["trees-traversal", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/6%20堆（优先队列）.md"
+      ]
+    },
+    {
+      "id": "hashing",
+      "title": "散列、哈希表与冲突处理",
+      "prerequisites": ["adt-and-storage", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/5%20散列.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec5%20Hashing.md"
+      ]
+    },
+    {
+      "id": "sorting-foundations",
+      "title": "排序问题、稳定性与比较模型",
+      "prerequisites": ["linear-lists", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/7%20排序算法.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec7%20Sorting.md"
+      ]
+    },
+    {
+      "id": "elementary-sorts",
+      "title": "冒泡、选择与插入排序",
+      "prerequisites": ["sorting-foundations"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/7%20排序算法.md"
+      ]
+    },
+    {
+      "id": "efficient-sorts",
+      "title": "希尔、堆、归并与快速排序",
+      "prerequisites": ["sorting-foundations", "heaps-priority-queues"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/7%20排序算法.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec7%20Sorting.md"
+      ]
+    },
+    {
+      "id": "linear-sorts",
+      "title": "计数、桶与基数排序",
+      "prerequisites": ["sorting-foundations", "hashing"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/7%20排序算法.md"
+      ]
+    },
+    {
+      "id": "disjoint-sets",
+      "title": "并查集与动态连通性",
+      "prerequisites": ["trees-traversal", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/8%20不相关集.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec8%20Disjoint%20Set%20Class.md"
+      ]
+    },
+    {
+      "id": "graph-models",
+      "title": "图的概念、性质与存储",
+      "prerequisites": ["adt-and-storage", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/9%20图.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec6%20Graphs.md"
+      ]
+    },
+    {
+      "id": "graph-traversal",
+      "title": "图遍历：DFS、BFS 与连通分量",
+      "prerequisites": ["graph-models", "stacks-queues"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec9%20Graph%20Algorithms(2).md"
+      ]
+    },
+    {
+      "id": "topological-sorting",
+      "title": "拓扑排序与 DAG",
+      "prerequisites": ["graph-traversal"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec9%20Graph%20Algorithms(2).md"
+      ]
+    },
+    {
+      "id": "shortest-paths",
+      "title": "最短路径：BFS、Dijkstra 与全源算法",
+      "prerequisites": ["graph-models", "heaps-priority-queues"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec6%20Graphs.md",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec9%20Graph%20Algorithms(3).md"
+      ]
+    },
+    {
+      "id": "minimum-spanning-tree",
+      "title": "最小生成树：Prim 与 Kruskal",
+      "prerequisites": ["graph-models", "disjoint-sets", "heaps-priority-queues"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec9%20Graph%20Algorithms(4).md"
+      ]
+    },
+    {
+      "id": "brute-force",
+      "title": "蛮力法与枚举搜索",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/3-Brute%20Force-20240415(v3).ppt"
+      ]
+    },
+    {
+      "id": "divide-and-conquer",
+      "title": "分治法与递归分析",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/4-Divide-and-Conquer-20240422(v4).ppt",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/Dionysus%20Ge/7%20排序算法.md"
+      ]
+    },
+    {
+      "id": "decrease-and-conquer",
+      "title": "减治法：逐步缩小问题规模",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/5-Decrease-and-Conquer-20230309(v4).ppt"
+      ]
+    },
+    {
+      "id": "transform-and-conquer",
+      "title": "变换与征服：先改变问题表示",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/6-Transform-and-Conquer-20240425(v3).ppt"
+      ]
+    },
+    {
+      "id": "space-time-tradeoffs",
+      "title": "空间换时间与预处理",
+      "prerequisites": ["complexity-analysis", "adt-and-storage"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/7-Space%20and%20Time%20Tradeoffs-2024040501(v3).ppt"
+      ]
+    },
+    {
+      "id": "dynamic-programming",
+      "title": "动态规划：状态、转移与最优子结构",
+      "prerequisites": ["divide-and-conquer", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/8-Dynamic%20Programming-20240502(v2).ppt"
+      ]
+    },
+    {
+      "id": "greedy",
+      "title": "贪心法与正确性证明",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": [
+        "https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析/9-Greedy%20Technique-20240510(v3).ppt",
+        "https://github.com/4512abc/SCUT/blob/main/大二上课程资料/数据结构/笔记/TOTORO/Lec9%20Graph%20Algorithms(4).md"
+      ]
+    },
+    {
+      "id": "algorithm-correctness",
+      "title": "算法正确性：循环不变式与归纳证明",
+      "prerequisites": ["algorithm-foundations", "complexity-analysis"],
+      "sources": ["https://github.com/4512abc/SCUT/tree/main/大二下课程资料/算法设计与分析"]
+    }
+  ]
+}

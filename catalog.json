@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "communityId": "babel-community",
+  "channel": "preview",
+  "topics": [
+    {
+      "id": "operating-systems",
+      "title": "操作系统 · 知识星图",
+      "description": "从计算机的基本执行模型出发，逐层理解进程、调度、并发、内存和文件系统。箭头表示先修关系。",
+      "revision": "216392ac09bdff7553965ff9f7ade8429647ace80d6194a904b6f4d8e9e7aa81",
+      "nodeCount": 10,
+      "snapshotPath": "snapshots/operating-systems.json"
+    },
+    {
+      "id": "scut-data-structures-algorithms",
+      "title": "SCUT · 数据结构与算法",
+      "description": "以华南理工大学软件学院公开课程资料为线索，独立重写数据结构、图算法与算法设计范式。Git 先修 DAG 把逻辑结构、存储表示、复杂度分析、典型算法与设计策略连接起来；不包含原始课件、试卷或他人笔记。",
+      "revision": "4d87e8180bebd3723cc09ca272eac73cfc7b219d303760d72a3de3d2fbbd1135",
+      "nodeCount": 28,
+      "snapshotPath": "snapshots/scut-data-structures-algorithms.json"
+    }
+  ]
+}

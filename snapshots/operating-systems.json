@@ -1,0 +1,103 @@
+{
+  "revision": "216392ac09bdff7553965ff9f7ade8429647ace80d6194a904b6f4d8e9e7aa81",
+  "framework": {
+    "schemaVersion": 1,
+    "id": "operating-systems",
+    "title": "操作系统 · 知识星图",
+    "description": "从计算机的基本执行模型出发，逐层理解进程、调度、并发、内存和文件系统。箭头表示先修关系。",
+    "nodes": [
+      {
+        "id": "deadlock",
+        "title": "死锁分析",
+        "markdown": "死锁需要互斥、占有并等待、不可剥夺、循环等待四个必要条件。破坏至少一个条件可预防死锁。",
+        "prerequisites": [
+          "scheduling",
+          "sync"
+        ],
+        "sources": []
+      },
+      {
+        "id": "design",
+        "title": "操作系统综合设计",
+        "markdown": "结合调度、同步、虚拟内存、文件系统分析一个程序执行时的资源管理与性能瓶颈。",
+        "prerequisites": [
+          "deadlock",
+          "filesystem",
+          "vm"
+        ],
+        "sources": []
+      },
+      {
+        "id": "filesystem",
+        "title": "文件系统与缓存",
+        "markdown": "文件系统提供命名、目录、权限与持久化。缓存改善访问性能，但一致性和崩溃恢复需要额外机制。",
+        "prerequisites": [
+          "kernel",
+          "memory"
+        ],
+        "sources": []
+      },
+      {
+        "id": "hardware",
+        "title": "计算机执行模型",
+        "markdown": "CPU 执行指令，内存保存程序与数据。理解寄存器、程序计数器和指令周期，是理解操作系统的基础。",
+        "prerequisites": [],
+        "sources": []
+      },
+      {
+        "id": "kernel",
+        "title": "内核与系统调用",
+        "markdown": "内核管理硬件资源；用户程序通过系统调用请求受保护的操作。区分用户态与内核态。",
+        "prerequisites": [
+          "hardware"
+        ],
+        "sources": []
+      },
+      {
+        "id": "memory",
+        "title": "地址空间与分页",
+        "markdown": "虚拟地址经页表翻译为物理地址。分页允许非连续分配，并为进程提供隔离。",
+        "prerequisites": [
+          "kernel"
+        ],
+        "sources": []
+      },
+      {
+        "id": "process",
+        "title": "进程与线程",
+        "markdown": "进程拥有独立地址空间与资源；线程是进程中的执行流。上下文切换保存并恢复执行状态。",
+        "prerequisites": [
+          "kernel"
+        ],
+        "sources": []
+      },
+      {
+        "id": "scheduling",
+        "title": "CPU 调度",
+        "markdown": "调度器选择下一条执行流。比较 FCFS、SJF 与时间片轮转在响应时间、公平性和吞吐量上的取舍。",
+        "prerequisites": [
+          "process"
+        ],
+        "sources": []
+      },
+      {
+        "id": "sync",
+        "title": "互斥与同步",
+        "markdown": "临界区访问共享资源需要协调。互斥锁保证排他访问，信号量与条件变量表达同步关系。",
+        "prerequisites": [
+          "process"
+        ],
+        "sources": []
+      },
+      {
+        "id": "vm",
+        "title": "虚拟内存与置换",
+        "markdown": "按需分页让程序不必一次全部装入物理内存。缺页触发页调入；页面置换在内存不足时选择牺牲页。",
+        "prerequisites": [
+          "memory"
+        ],
+        "sources": []
+      }
+    ]
+  }
+}
